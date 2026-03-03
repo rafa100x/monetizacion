@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-quik-cyan: #00b5cc;
+  --color-quik-coral: #f0645d;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+.medical-grid {
+  background-image: radial-gradient(circle at 2px 2px, #e2e8f0 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-slate-200 shadow-xl;
+}
+
+.pill-button {
+  @apply rounded-[50px] px-8 py-4 font-bold transition-all active:scale-95 shadow-lg;
+}
